@@ -1,0 +1,15 @@
+{
+  "name": "Socratize: survival-analysis",
+  "image": "mcr.microsoft.com/devcontainers/r:4",
+  "postCreateCommand": "bash setup.sh",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "GitHub.copilot",
+        "GitHub.copilot-chat",
+        "REditorSupport.r",
+        "RDebugger.r-debugger"
+      ]
+    }
+  }
+}
